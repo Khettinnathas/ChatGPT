@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello — พื้นที่เริ่มต้นของคุณ</title>
+<style>
+:root{font-family:system-ui,-apple-system,sans-serif;color:#173b34;background:#f7f8f2}*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:1080px;margin:auto;padding:28px}header{display:flex;justify-content:space-between;align-items:center}.logo{font-size:23px;font-weight:800;letter-spacing:-1px}.tag{border:1px solid #d5dfd3;border-radius:30px;padding:8px 14px;font-size:13px}main{padding-top:70px}.eyebrow{color:#527d52;font-size:13px;letter-spacing:2px;font-weight:700}h1{font-size:clamp(42px,7vw,78px);line-height:1.16;letter-spacing:-2px;max-width:850px;margin:20px 0}h1 span{color:#6c9254}.intro{color:#65776e;line-height:1.9;max-width:570px;font-size:18px}.actions{display:flex;align-items:center;gap:18px;margin:30px 0 55px;flex-wrap:wrap}button{border:0;background:#234f3f;color:white;border-radius:14px;padding:16px 24px;font:inherit;cursor:pointer}button:hover{background:#376c54}button:focus-visible{outline:3px solid #87af62;outline-offset:4px}.note{color:#6b7e70;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e0e7da;border-radius:22px;padding:28px}.icon{font-size:25px}.card h2{font-size:19px;margin:20px 0 8px}.card p{color:#718075;line-height:1.8;font-size:14px;margin:0}footer{font-size:12px;color:#7c897d;padding-top:48px;padding-bottom:35px}#greeting{min-height:28px;margin:0;color:#365d3b}@media(max-width:650px){main{padding-top:35px}.cards{grid-template-columns:1fr}header,main,footer{padding-left:22px;padding-right:22px}.tag{font-size:11px}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header><div class="logo">hello<span style="color:#80a45c">.</span></div><span class="tag">พื้นที่เล็ก ๆ สำหรับไอเดียใหม่</span></header>
+<main>
+<div class="eyebrow">YOUR NEXT CHAPTER</div>
+<h1>ทุกไอเดียที่ยิ่งใหญ่<br>เริ่มจาก<span>ก้าวเล็ก ๆ</span></h1>
+<p class="intro">ยินดีต้อนรับสู่เว็บแรกของคุณ พื้นที่เรียบง่ายสำหรับทดลอง สร้างสรรค์ และเปลี่ยนสิ่งที่คิดให้กลายเป็นจริง</p>
+<div class="actions"><button id="hello" type="button">ลองทักทายกัน ↗</button><span class="note">สร้างด้วยความอยากรู้อยากเห็น</span></div>
+<p id="greeting" role="status" aria-live="polite"></p>
+<section class="cards" aria-label="สิ่งที่คุณเริ่มทำได้">
+<article class="card"><div class="icon" aria-hidden="true">✳</div><h2>เริ่มจากไอเดีย</h2><p>มีอะไรอยู่ในใจ ลองเขียนออกมา ทุกความเป็นไปได้เริ่มต้นที่ตรงนี้</p></article>
+<article class="card"><div class="icon" aria-hidden="true">◈</div><h2>ทดลองให้สนุก</h2><p>ปรับสี เปลี่ยนข้อความ เติมสิ่งที่ชอบ แล้วทำให้พื้นที่นี้เป็นตัวคุณ</p></article>
+<article class="card"><div class="icon" aria-hidden="true">↗</div><h2>ค่อย ๆ เติบโต</h2><p>จากหน้าเว็บเล็ก ๆ วันนี้ ต่อยอดเป็นโปรเจกต์ใหม่ในวันพรุ่งนี้</p></article>
+</section>
+</main>
+<footer>HELLO WORLD · เว็บตัวอย่างแรกของคุณ</footer>
+<script>
+document.getElementById('hello').addEventListener('click', () => {
+ document.getElementById('greeting').textContent = 'สวัสดีครับ 👋 เว็บแรกของคุณพร้อมให้ต่อยอดแล้ว!';
+});
+</script>
+</body>
+</html>
